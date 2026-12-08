@@ -67,6 +67,7 @@ the shell screen and `prefix Ctrl-k` to delete to the end of the line.
 
 | Key (after prefix)  | Action                                                |
 |---------------------|-------------------------------------------------------|
+| `?`                 | Shortcuts menu: lists these keys, and runs one when you press its key or click it |
 | `\|` / `-`          | Split side by side / top and bottom                   |
 | `\` / `_`           | Full-height split on the right / full-width at bottom |
 | `T`                 | Small terminal (25% high) below, for builds and tests |
